@@ -1,0 +1,109 @@
+{
+  "pdf_sha256": "a3b4adaa7683d1df7405cb33b3cfc6a4e1bf5ada87fee32ff10aab963dce8356",
+  "contract_sha256": "deb86c7d3adedd318f32e5afd0f0d42be650eb96321a584b17d9cbeadd87c3d8",
+  "decision": "HOLD",
+  "release_rule": "NAV-RELEASE",
+  "checks": 12,
+  "issues": 4,
+  "rows": [
+    {
+      "source_page": 2,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 2,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 3,
+      "state": "WRONG_TARGET",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 2,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Home",
+      "expected": 1,
+      "actual": null,
+      "state": "MISSING",
+      "rule": "NAV-AMBIG"
+    },
+    {
+      "source_page": 3,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Support",
+      "expected": 5,
+      "actual": [
+        5,
+        1
+      ],
+      "state": "AMBIGUOUS",
+      "rule": "NAV-AMBIG"
+    },
+    {
+      "source_page": 5,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 5,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": null,
+      "state": "UNVERIFIED",
+      "rule": "NAV-AMBIG"
+    },
+    {
+      "source_page": 5,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    }
+  ]
+}

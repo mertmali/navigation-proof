@@ -1,0 +1,26 @@
+[
+  {
+    "rule": "NAV-TARGET",
+    "query": "\"explicit target contract\"",
+    "receipt": "target.receipt.json",
+    "object_id": "sha256-516cb17967f488b5305f73aedf9cf9e1d0524b1197f27cbf0ade218a0fe21e5e",
+    "rule_excerpt": "source: skills/nav-target-contract/SKILL.md\nlocator: lines 5-7\n\n# NAV-TARGET: explicit target contract\nA resolved internal link can still be wrong. Start with a current publisher-approved page map, defined independently of the link annotations. Use one-based physical page numbers, not printed labels, page names, or the previous revision's index. Resolve each internal destination to a physical page number in the current PDF. For an expected tab on a declared source page, classify a single resolved destination as MATCH only when it equals the approved target; classify a different in-range destination as WRONG_TARGET. A page inserted before the destination shifts physical numbering. Never infer intent from a link being present or from a prior revision. If the current mapping is unavailable, stop and request it instead of marking the artifact safe.",
+    "verified": true
+  },
+  {
+    "rule": "NAV-AMBIG",
+    "query": "\"ambiguity gate\"",
+    "receipt": "ambiguity.receipt.json",
+    "object_id": "sha256-bda1e1b5fdbdc9e6abae57f53b883ff9eaed94c78a842d7806afdeaff4f6c556",
+    "rule_excerpt": "source: skills/nav-ambiguity-gate/SKILL.md\nlocator: lines 5-7\n\n# NAV-AMBIG: ambiguity gate\nA tab is a publisher-declared region on a source page. Examine all link annotations intersecting that region using the same coordinate system; do not activate any link. No matching annotation is MISSING. More than one significant overlap is AMBIGUOUS even if candidates target the same page (a viewer may choose a different hotspot). Exactly one annotation that does not resolve to an internal physical page is UNVERIFIED; external URIs, unsupported actions and corrupt destinations remain unverified. Only a single matching internal link can reach the target comparison. In this example significant overlap is intersection-over-union at least 0.6. A separate visual check is still necessary when shapes, rotations or layout differ.",
+    "verified": true
+  },
+  {
+    "rule": "NAV-RELEASE",
+    "query": "\"evidence is not a verdict\"",
+    "receipt": "release.receipt.json",
+    "object_id": "sha256-131be1f2fa924ac855025c5e8d3eef251b2518b58e4dbddfd91377cf9741e1ea",
+    "rule_excerpt": "source: skills/nav-release-evidence/SKILL.md\nlocator: lines 5-7\n\n# NAV-RELEASE: evidence is not a verdict\nMake a release decision from the observed document and explicit expected destinations. HOLD if any expected tab is missing, ambiguous, unverified or goes to a wrong target. Mark READY FOR MANUAL REVIEW only when every declared check matches; this is not a warranty, completeness claim, or substitute for testing the target PDF viewer. Record the synthetic test input digest and rule identifiers with the report. A pinned Knolo receipt verifies that a particular rule was retrieved and the query replayed, not that the reader or audit program applied it correctly. Verify the rule pin separately, run the deterministic checks, compare with an independent expected fixture, and retain known-failure cases. Do not share production PDF contents or private queries as a public demo.",
+    "verified": true
+  }
+]

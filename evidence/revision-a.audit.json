@@ -1,0 +1,82 @@
+{
+  "pdf_sha256": "40f49d39f98614f82320985a33184a30c6f7c715d0c7f96999bdbbb78601c77e",
+  "contract_sha256": "31c7885466e6aad07d5f704e5d2805330bc6740b223e5a653de9aa90b7a686e4",
+  "decision": "READY FOR MANUAL REVIEW",
+  "release_rule": "NAV-RELEASE",
+  "checks": 9,
+  "issues": 0,
+  "rows": [
+    {
+      "source_page": 2,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 2,
+      "tab": "Invoices",
+      "expected": 3,
+      "actual": 3,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 2,
+      "tab": "Support",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Invoices",
+      "expected": 3,
+      "actual": 3,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Support",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Invoices",
+      "expected": 3,
+      "actual": 3,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Support",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    }
+  ]
+}

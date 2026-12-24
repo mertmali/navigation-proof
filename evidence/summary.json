@@ -1,0 +1,30 @@
+{
+  "pin": {
+    "sha256": "29e809d1e59bade59a3b41861869fc1c87d25940b31b87091e372e526351c766",
+    "stateRoot": "sha256-361243aea29ba65fa3b48d6cf45d9053cbe09c557590cb25583608c7f844a74c"
+  },
+  "three_rule_receipts_verified": true,
+  "tampered_image": {
+    "rejected": true,
+    "exit_code": 1,
+    "message": "knolo: Receipt bundle pack byte digest mismatch."
+  },
+  "document_results": {
+    "revision-a": {
+      "checks": 9,
+      "issues": 0,
+      "decision": "READY FOR MANUAL REVIEW"
+    },
+    "revision-b-good": {
+      "checks": 12,
+      "issues": 0,
+      "decision": "READY FOR MANUAL REVIEW"
+    },
+    "revision-b-broken": {
+      "checks": 12,
+      "issues": 4,
+      "decision": "HOLD"
+    }
+  },
+  "limitation": "Receipts prove pinned rule retrieval integrity; document checks and explicit target contract establish the separate audit outcome."
+}

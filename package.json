@@ -1,0 +1,18 @@
+{
+  "name": "navigation-proof-demo",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.13",
+    "@knolo/core": "6.2.7",
+    "@knolo/mcp": "0.2.6",
+    "esbuild": "0.28.2",
+    "pdfjs-dist": "6.5.438"
+  },
+  "scripts": {
+    "build:lab": "node lab/build.mjs",
+    "lab": "node lab/serve.mjs",
+    "test:lab": "node --test lab/*.test.mjs"
+  }
+}

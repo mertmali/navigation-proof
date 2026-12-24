@@ -1,0 +1,106 @@
+{
+  "pdf_sha256": "6f7c09c5224e56a2c1b69e216c4a9fd5945e73f14278db82ffb832c316ed92e9",
+  "contract_sha256": "deb86c7d3adedd318f32e5afd0f0d42be650eb96321a584b17d9cbeadd87c3d8",
+  "decision": "READY FOR MANUAL REVIEW",
+  "release_rule": "NAV-RELEASE",
+  "checks": 12,
+  "issues": 0,
+  "rows": [
+    {
+      "source_page": 2,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 2,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 2,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 3,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 4,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 5,
+      "tab": "Home",
+      "expected": 1,
+      "actual": 1,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 5,
+      "tab": "Invoices",
+      "expected": 4,
+      "actual": 4,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    },
+    {
+      "source_page": 5,
+      "tab": "Support",
+      "expected": 5,
+      "actual": 5,
+      "state": "MATCH",
+      "rule": "NAV-TARGET"
+    }
+  ]
+}

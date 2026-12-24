@@ -1,0 +1,34 @@
+{
+  "page_count": 4,
+  "regions": {
+    "Home": [
+      60,
+      720,
+      135,
+      748
+    ],
+    "Invoices": [
+      145,
+      720,
+      240,
+      748
+    ],
+    "Support": [
+      250,
+      720,
+      345,
+      748
+    ]
+  },
+  "source_pages": [
+    2,
+    3,
+    4
+  ],
+  "expected_targets": {
+    "Home": 1,
+    "Invoices": 3,
+    "Support": 4
+  },
+  "overlap_threshold": 0.6
+}

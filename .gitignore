@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+.venv/
+.work/
+__pycache__/
+fresh-evidence/
+dist-lab/
+*.zip
